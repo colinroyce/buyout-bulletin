@@ -1,0 +1,43 @@
+    body {
+    font-family: 'Crimson Text', serif;
+    line-height: 2;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    background: black;
+}
+
+header {
+    background: black;
+    display: inline-flex;
+    color: white;
+    font-size: 1.25rem;
+    padding: 2rem 0;
+    text-align: center;
+    margin-left: 10rem;
+}
+
+header img {
+    max-width: 150px;
+    margin-right: 25rem;
+    height: auto;
+    display: inline-block;
+    outline-style: solid;
+    outline-width: .15rem;
+    outline-color: white;
+}
+
+#map svg {
+    display: block;
+    margin: auto;
+    background: black;
+}
+
+
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    margin-top: 3rem;
+}

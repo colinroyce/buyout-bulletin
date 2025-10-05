@@ -1,0 +1,4 @@
+.env
+node_modules/
+blackstone-scraper/.env
+blackstone-scraper/node_modules/

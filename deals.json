@@ -1,0 +1,34 @@
+[
+  {
+    "company": "Sempra Infrastructure Partners",
+    "location": "San Diego, California",
+    "lat": 32.715738,
+    "lng": -117.1610838,
+    "pressReleaseUrl": "https://www.blackstone.com/news/press/blackstone-credit-insurance-leads-7-billion-investment-in-sempra-infrastructure-partners-port-arthur-lng-phase-2/",
+    "title": "Blackstone Credit & Insurance Leads $7 Billion Investment in Sempra Infrastructure Partners’ Port Arthur LNG Phase 2"
+  },
+  {
+    "company": "Blackstone Mortgage Trust, Inc. (BXMT)",
+    "location": "New York, NY",
+    "lat": 40.7127753,
+    "lng": -74.0059728,
+    "pressReleaseUrl": "https://www.blackstone.com/news/press/blackstone-real-estate-announces-key-leadership-appointments/",
+    "title": "Blackstone Real Estate Announces Key Leadership Appointments"
+  },
+  {
+    "company": "Hill Top Energy Center",
+    "location": "Greene County, Pennsylvania",
+    "lat": 39.8113005,
+    "lng": -80.1875065,
+    "pressReleaseUrl": "https://www.blackstone.com/news/press/blackstone-announces-agreement-to-acquire-hill-top-energy-center-in-western-pennsylvania-for-nearly-1-billion/",
+    "title": "Blackstone Announces Agreement to Acquire Hill Top Energy Center in Western Pennsylvania for Nearly $1 Billion"
+  },
+  {
+    "company": "new multinational MGA Platform",
+    "location": "New York, NY",
+    "lat": 40.7127753,
+    "lng": -74.0059728,
+    "pressReleaseUrl": "https://www.blackstone.com/news/press/amtrust-financial-services-and-blackstone-credit-insurance-enter-into-strategic-transaction-for-amtrusts-global-mga-and-fee-businesses/",
+    "title": "AmTrust Financial Services and Blackstone Credit & Insurance Enter Into Strategic Transaction for AmTrust’s Global MGA and Fee Businesses"
+  }
+]
